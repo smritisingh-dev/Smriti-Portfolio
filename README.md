@@ -62,7 +62,7 @@ Open **`http://127.0.0.1:8050`** in your browser. To configure your own admin pa
 
 - **Email:** [singhsmriti82371@gmail.com](mailto:singhsmriti82371@gmail.com)
 - **LinkedIn:** [linkedin.com/in/smriti-singh06](https://www.linkedin.com/in/smriti-singh06)
-- **GitHub:** [github.com/singhsmriti82371-glitch](https://github.com/singhsmriti82371-glitch)
+- **GitHub:** [github.com/smritisingh-dev](https://github.com/smritisingh-dev)
 - **HackerRank:** [hackerrank.com/profile/singhsmriti82371](https://www.hackerrank.com/profile/singhsmriti82371)
 - **LeetCode:** [leetcode.com/u/Smriti_Singh_](https://leetcode.com/u/Smriti_Singh_)
 
