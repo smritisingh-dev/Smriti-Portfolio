@@ -289,7 +289,7 @@ def init_db_on_conn(conn: sqlite3.Connection) -> None:
             # 4. MY JOURNEY SO FAR
             ("journey", "Ashbourne Intelligence", "Full Stack Developer · US (Remote)", "Present", "Dec 2026 – Present",
              "Built & integrated scalable web features and APIs, improved testing & debugging workflows across sprints, and delivered end-to-end modules.",
-             "/static/images/desk.jpg", "", "", ["Experience", "Full Stack"], 1),
+             "/static/images/ashbourne-real.jpg", "", "", ["Experience", "Full Stack"], 1),
             ("journey", "UPMARK", "Founder · Raipur, India", "Founder", "Dec 2026 – Present",
              "Led product vision & brand strategy for a student venture, managing end-to-end execution from concept to launch.",
              "/static/images/award.jpg", "", "", ["Founder", "Startup", "Leadership"], 2),
@@ -298,19 +298,19 @@ def init_db_on_conn(conn: sqlite3.Connection) -> None:
              "/static/images/cybernexus.jpg", "", "", ["Internship", "Frontend"], 3),
             ("journey", "CodeAlpha", "Frontend Developer Intern", "Internship", "Dec 2026 (1 mo)",
              "Built responsive web interfaces and improved user-friendly UI/UX flows.",
-             "/static/images/cybernexus.jpg", "", "", ["Internship", "Frontend"], 4),
+             "/static/images/codealpha-real.jpg", "", "", ["Internship", "Frontend"], 4),
             ("journey", "CREWAVE", "Campus Brand Ambassador · Raipur (Remote)", "Internship", "Dec 2026 (1 mo)",
              "Drove student outreach via campus promotional drives, increased event participation, and built campus community.",
-             "/static/images/hackathon.jpg", "", "", ["Community", "Leadership"], 5),
+             "/static/images/crewave-real.jpg", "", "", ["Community", "Leadership"], 5),
             ("journey", "OnPoint Media", "Digital Marketing & Content Intern (Remote)", "Internship", "Nov 2026 – Dec 2026",
              "Boosted online brand visibility through targeted content campaigns, structured content calendars, and campaign research.",
              "/static/images/award.jpg", "", "", ["Marketing", "Content"], 6),
             ("journey", "SSIPMT, Raipur (CSVTU)", "B.Tech CSE (AI) · 75%", "Education", "Jul 2025 – Jul 2029",
              "Pursuing B.Tech in Computer Science & Engineering (AI) (75%) while leading 9+ hackathons and shipping 8+ live apps.",
-             "/static/images/scanner.jpg", "", "", ["B.Tech", "75%", "AI"], 7),
+             "/static/images/ssipmt-real.jpg", "", "", ["B.Tech", "75%", "AI"], 7),
             ("journey", "Holy Cross, Byron Bazar, Raipur", "Higher Secondary (PCM) · 75%", "Education", "2022 – 2024",
              "Completed Higher Secondary (PCM) with 75%, building strong foundations in Mathematics, Physics, debate, and sports.",
-             "/static/images/award.jpg", "", "", ["PCM", "75%", "Raipur"], 8),
+             "/static/images/holycross-real.jpg", "", "", ["PCM", "75%", "Raipur"], 8),
         ]
         cur.executemany(
             """INSERT INTO items (
@@ -338,7 +338,7 @@ def init_db_on_conn(conn: sqlite3.Connection) -> None:
              "/static/images/hackathon.jpg", "", "", ["Debate", "Sports", "School"], 4),
             ("school", "Higher Secondary (PCM) — 75%", "Holy Cross, Byron Bazar, Raipur", "Academics", "School",
              "Completed Higher Secondary (PCM stream) with 75% at Holy Cross, Byron Bazar, Raipur.",
-             "/static/images/desk.jpg", "", "", ["PCM", "75%", "Holy Cross"], 5),
+             "/static/images/holycross-real.jpg", "", "", ["PCM", "75%", "Holy Cross"], 5),
         ]
         cur.executemany(
             """INSERT INTO items (
