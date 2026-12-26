@@ -165,9 +165,23 @@ function renderCarousel(sectionKey) {
   });
 }
 
+function renderCertificatesChips() {
+  const box = document.getElementById("track-certificates");
+  if (!box) return;
+  const items = (DATA.sections && DATA.sections.certificates) || [];
+  if (!items.length) {
+    box.innerHTML = `<span class="skill-chip">No certificates added yet</span>`;
+    return;
+  }
+  box.innerHTML = items
+    .map((it) => `<span class="skill-chip">${esc(it.title)}${it.date_label ? ` (${esc(it.date_label)})` : ""}</span>`)
+    .join("");
+}
+
 function renderAll() {
   renderProfile();
-  ["projects", "journey", "wins", "participated", "school", "certificates"].forEach(renderCarousel);
+  ["projects", "journey", "wins", "participated", "school"].forEach(renderCarousel);
+  renderCertificatesChips();
 }
 
 async function loadPortfolio() {
